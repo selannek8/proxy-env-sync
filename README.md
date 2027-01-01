@@ -1,0 +1,1 @@
+Syncs proxy rule environment variables against a dotenv example, streaming line-buffered Markdown table rows to stdout.
